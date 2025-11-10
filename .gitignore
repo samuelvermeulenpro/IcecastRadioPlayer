@@ -1,0 +1,4 @@
+conf/player.conf.js
+conf/streaminfo.conf.php
+img/subcover/*
+!img/subcover/index.html
